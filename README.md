@@ -1,7 +1,7 @@
 ## Hi there 👋
 
 <div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f172a,100:1e3a8a&height=180&section=header&text=Alexander%20Levchenko&fontSize=42&fontColor=ffffff&fontAlignY=38&desc=Data%20Science%20%7C%20Big%20Data%20Engineering%20%7C%20Quant%20Finance&descAlignY=62&descSize=16" width="100%" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f172a,100:1e3a8a&height=180&section=header&text=Alexander%20Levchenko&fontSize=42&fontColor=ffffff&fontAlignY=38&desc=Data%20Science%20%7C%20Big%20Data%20Engineering%20%7C%Corporate%20Finance&descAlignY=62&descSize=16" width="100%" />
 </div>
 
 <p align="center">
