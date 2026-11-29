@@ -45,10 +45,3 @@ Economics student (**HSE University, Research Track**) bridging **production dat
 | **[Birkenstock IPO Valuation](https://github.com/PypsenishAL/Birkenstock-IPO-Valuation)** | `DCF` `WACC` `Multiples` | 7-year FCFF model yielding **$38.85/share** (−15.5% vs IPO price); demonstrated a 56% Forward EV/EBITDA sensitivity to peer selection (On Holding). |
 
 ---
-
-### GitHub Analytics
-
-<div align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=PypsenishAL&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0D1117" />
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=PypsenishAL&layout=compact&theme=tokyonight&hide_border=true&bg_color=0D1117" />
-</div>
